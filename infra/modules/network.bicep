@@ -3,7 +3,7 @@ targetScope = 'resourceGroup'
 // General parameters
 
 @description('Azure region for network resources')
-param location string = 'switzerlandnorth'
+param location string
 
 // Operational Technology (OT) network parameters
 

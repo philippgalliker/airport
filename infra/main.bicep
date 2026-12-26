@@ -3,7 +3,7 @@ targetScope = 'resourceGroup'
 // General parameters
 
 @description('Azure region for infrastructure resources')
-param location string = 'switzerlandnorth'
+param location string = resourceGroup().location
 
 // Infrastructure modules
 
