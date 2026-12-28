@@ -108,6 +108,22 @@ az resource list \
 
 ## Operations
 
+### Connect to the Apron Gateway VM via Azure Bastion
+
+1. In the Azure portal, open **Virtual machines** → **vm-apron-gateway**.
+2. Select **Connect** → **Bastion**.
+3. Under **Authentication Type**, select **SSH Private Key from Local File**.
+4. Verify that **Username** matches the value of `AIRPORT_ADMIN_USERNAME`
+   used during deployment.
+5. Under **Local File**, select `~/.ssh/airport-apron-gateway-dev`
+   (the private key without `.pub`).
+   On macOS, press `Cmd+Shift+G` in the file picker to open `~/.ssh/`.
+6. Enter the SSH key passphrase when prompted.
+7. Select **Connect** to open the SSH session.
+
+Run `hostname` and `whoami` to verify the VM name and signed-in user.
+Run `exit` to close the SSH session.
+
 ### Check virtual machine power state
 
 ```bash
