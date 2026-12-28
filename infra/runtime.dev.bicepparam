@@ -1,6 +1,6 @@
 using './runtime.bicep'
 
-param networkResourceGroupName = 'rg-acdm-dev-sec'
+param networkResourceGroupName = 'rg-acdm-network-dev-sec'
 
 param apronGatewayImageVersion = '24.04.202612220'
 

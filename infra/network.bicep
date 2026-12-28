@@ -12,7 +12,7 @@ param itBastionName string = 'vnet-it-bastion'
 
 // Infrastructure modules
 
-module network './modules/network.bicep' = {
+module network './modules/airport-network.bicep' = {
   name: 'network-deployment'
   params: {
     location: location

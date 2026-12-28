@@ -42,7 +42,7 @@ export AIRPORT_SHUTDOWN_EMAIL='<email-address>'
 
 ```bash
 az group create \
-  --name rg-acdm-dev-sec \
+  --name rg-acdm-network-dev-sec \
   --location swedencentral
 
 az group create \
@@ -56,20 +56,20 @@ Validate and review planned changes:
 
 ```bash
 az deployment group validate \
-  --resource-group rg-acdm-dev-sec \
-  --template-file infra/main.bicep
+  --resource-group rg-acdm-network-dev-sec \
+  --template-file infra/network.bicep
 
 az deployment group what-if \
-  --resource-group rg-acdm-dev-sec \
-  --template-file infra/main.bicep
+  --resource-group rg-acdm-network-dev-sec \
+  --template-file infra/network.bicep
 ```
 
 Deploy after reviewing the changes:
 
 ```bash
 az deployment group create \
-  --resource-group rg-acdm-dev-sec \
-  --template-file infra/main.bicep
+  --resource-group rg-acdm-network-dev-sec \
+  --template-file infra/network.bicep
 ```
 
 ### 6. Deploy runtime infrastructure
@@ -98,7 +98,7 @@ az deployment group create \
 
 ```bash
 az resource list \
-  --resource-group rg-acdm-dev-sec \
+  --resource-group rg-acdm-network-dev-sec \
   --output table
 
 az resource list \
