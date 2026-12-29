@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble/
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+.VolumeIcon.icns
+.DocumentRevisions-V100/
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux desktop and removable media
+.directory
+.Trash-*/
+.nfs*
+
+# Unix editor backups, swap files and lock files
+*~
+*.swp
+*.swo
+.\#*
+\#*\#
